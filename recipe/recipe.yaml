@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.1.1"
+  version: "0.1.2"
   python_min: "3.10"
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/amica-python/amica_python-${{ version }}.tar.gz
-  sha256: cfcf0e98c1f5db858ca57ec7b1265e517062389c23d236b3bba83dac21855056
+  sha256: 00118550647a2bc0e5c3c1a3c2f143c22c195a514d05f00419362b1eade0d211
 
 build:
   number: 0
