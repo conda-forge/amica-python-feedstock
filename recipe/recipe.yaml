@@ -24,7 +24,6 @@ requirements:
     - pip
   run:
     - python >=${{ python_min }}
-    - loguru >=0.6.0
     - rich >=13.7
     - pooch >=1.6
     - psutil
